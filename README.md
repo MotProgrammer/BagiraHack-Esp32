@@ -1,2 +1,2 @@
 # BagiraHack-Esp32
-it's my version of bruce for esp32, based on the flipper fold zero firmware
+Hello! This is the "Bhack" firmware for esp32c3 boards. With this firmware, you can control devices that have access to WIFI and Bluetooth. The board connection diagram and the components required for this firmware will be described in this repository.
